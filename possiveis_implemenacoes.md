@@ -1,4 +1,4 @@
-# Além do Esperado - Implementações e Análises Avançadas
+# Implementações e Análises Avançadas
 
 ## 🚀 Melhorias Implementadas
 
